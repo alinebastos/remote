@@ -125,6 +125,7 @@ Jobs and tips for **Remote Work**.
 - [4 day week](https://4dayweek.io/)
 - [Angel](https://angel.co/)
 - [Back-end Brasil](https://github.com/backend-br/vagas/issues)
+- [CareerBoom](https://careerboom.ai)
 - [Codenation](http://codenation.com.br/)
 - [Foundedinholland](http://foundedinholland.com/)
 - [Front-end Brasil](https://github.com/frontendbr/vagas/issues)
